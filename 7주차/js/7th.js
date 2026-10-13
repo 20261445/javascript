@@ -15,8 +15,8 @@ function divideNumber() {
 }
 
 function calculateNumbers(operator) {
-    var num1 = parseFloat(prompt("첫 번째 숫자를 입력하세요:"));
-    var num2 = parseFloat(prompt("두 번째 숫자를 입력하세요:"));
+    var num1 = parseFloat(prompt("첫 번째 숫자를 입력해주세요:"));
+    var num2 = parseFloat(prompt("두 번째 숫자를 입력해주세요:"));
 
     if (isNaN(num1) || isNaN(num2)) {
         alert("숫자를 입력해 주세요.");
