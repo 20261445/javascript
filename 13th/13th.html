@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>주문 정보</title>
+    <script src="13th.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <form name="order">
+            <fieldset>
+                <legend>주문 정보</legend>
+                <ul>
+                    <li>
+                        <label for="billingName">이름 : </label>
+                        <input type="text" id="billingName" name="billingName">
+                    </li>
+                    <li>
+                        <label for="billingTel">전화번호 : </label>
+                        <input type="tel" id="billingTel" name="billingTel">
+                    </li>
+                    <li>
+                        <label for="billingAddr">주소 : </label>
+                        <input type="text" id="billingAddr" name="billingAddr">
+                    </li>
+                </ul>
+            </fieldset>
+        </form>
+
+        <form name="ship">
+            <fieldset>
+                <legend>배송 정보</legend>
+                <ul>
+                    <li>
+                        <input type="checkbox" id="shippingInfo" name="shippingInfo">
+                        <label for="shippingInfo">주문 정보와 배송 정보가 같습니다</label>
+                    </li>
+                    <li>
+                        <label for="shippingName">이름 : </label>
+                        <input type="text" id="shippingName" name="shippingName">
+                    </li>
+                    <li>
+                        <label for="shippingTel">전화번호 : </label>
+                        <input type="tel" id="shippingTel" name="shippingTel">
+                    </li>
+                    <li>
+                        <label for="shippingAddr">주소 : </label>
+                        <input type="text" id="shippingAddr" name="shippingAddr">
+                    </li>
+                </ul>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>
