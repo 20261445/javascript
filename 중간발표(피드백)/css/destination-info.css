@@ -1,0 +1,43 @@
+.info .destination-info {
+  margin: 14px 0;
+  padding: 13px;
+  border-radius: 10px;
+  background: rgba(255,255,255,.08);
+  color: #e2f1f1;
+  font-size: 12px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+.destination-info .trip-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 6px;
+  margin-top: 6px;
+}
+.destination-info .trip-weather > .trip-line { margin: 0 0 8px; }
+.destination-info .forecast .trip-line {
+  display: grid;
+  grid-template-columns: 38px 1fr auto auto;
+  gap: 6px;
+}
+.destination-info .forecast span:last-child { min-width: 59px; text-align: right; }
+@media (min-width: 801px) {
+  #travel-info:has(.destination-info) { max-height: min(490px, 100vh - 260px); }
+}
+.destination-info b, .destination-info a { color: #8ce5d7; }
+.destination-info a { text-underline-offset: 3px; }
+.destination-info a[href^="tel:"] { font-weight: bold; color: white; white-space: nowrap; }
+.destination-info small { display: block; margin-top: 8px; color: #badbdf; font-size: 11px; }
+.destination-info input, .destination-info button {
+  color-scheme: dark;
+  color: inherit;
+  font: inherit;
+  background: rgba(7,31,43,.45);
+  padding: 4px;
+  border-radius: 6px;
+  border: 1px solid rgba(205,244,238,.35);
+  cursor: pointer;
+}
+.destination-info .trip-contact { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.2); }
